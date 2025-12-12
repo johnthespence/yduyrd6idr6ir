@@ -1,0 +1,2 @@
+config SHIELD_HJKVBCTYUDRUD
+    def_bool $(shields_list_contains,hjkvbctyudrud)
